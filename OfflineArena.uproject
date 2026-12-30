@@ -1,0 +1,23 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.4",
+  "Category": "",
+  "Description": "Headless UE5 Offline Arena Game (Map + Characters + Lobby + Enemy AI)",
+  "Modules": [
+    {
+      "Name": "OfflineArena",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "Interchange",
+      "Enabled": true
+    },
+    {
+      "Name": "GLTFExporter",
+      "Enabled": true
+    }
+  ]
+}

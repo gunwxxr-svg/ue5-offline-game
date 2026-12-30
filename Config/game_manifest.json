@@ -1,0 +1,18 @@
+{
+  "game_title": "Offline Arena UE5",
+  "initial_enemy_count": 8,
+  "map_asset": "Assets/Map/map.glb",
+  "lobby_asset": "Assets/Lobby/lobby.glb",
+  "player_asset": "Assets/Characters/player.glb",
+  "enemy_asset": "Assets/Characters/enemy.glb",
+  "enemy_spawn_points": [
+    { "x": 1200.0, "y": 0.0, "z": 150.0 },
+    { "x": -1200.0, "y": 0.0, "z": 150.0 },
+    { "x": 0.0, "y": 1200.0, "z": 150.0 },
+    { "x": 0.0, "y": -1200.0, "z": 150.0 },
+    { "x": 850.0, "y": 850.0, "z": 150.0 },
+    { "x": -850.0, "y": 850.0, "z": 150.0 },
+    { "x": 850.0, "y": -850.0, "z": 150.0 },
+    { "x": -850.0, "y": -850.0, "z": 150.0 }
+  ]
+}
